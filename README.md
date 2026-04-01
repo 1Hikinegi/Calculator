@@ -33,3 +33,5 @@ shell
 - Use the arithmetic operation buttons (+, -, *, /) to perform calculations.
 - Use parentheses to group operations and control the order of calculations.
 - Click the clear button (C) to reset the calculator and start a new calculation.
+
+5. learning new things
